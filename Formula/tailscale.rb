@@ -2,8 +2,8 @@ class Tailscale < Formula
   desc "WireGuard mesh VPN, with exit nodes that work in tailscaled on macOS"
   homepage "https://tailscale.com"
   url "https://github.com/tailscale/tailscale.git",
-      tag:      "v1.106.3",
-      revision: "7e9999a533f50c39f18919e1879bc48cd963036c"
+      tag:      "v1.106.7",
+      revision: "d2641f8fb86254fe12d145ff57e6846603ef0257"
   license "BSD-3-Clause"
 
   depends_on "go" => :build
